@@ -927,19 +927,7 @@ footer {
 </style>
 </head>
 <body>
-<div id="custom-filter-bar" style="display:flex; gap:10px; justify-content:center; padding:12px; background:#1e293b; border-radius:10px; margin:10px auto; max-width:900px; flex-wrap:wrap; position:relative; z-index:999;">
-  <input type="text" id="globalUniSearch" placeholder="Üniversite veya şehir ara..." style="padding:8px 12px; border-radius:6px; border:1px solid #475569; min-width:220px; color:#000;">
-  <select id="globalUniType" style="padding:8px 12px; border-radius:6px; border:1px solid #475569; color:#000;">
-    <option value="all">Tüm Türler</option>
-    <option value="devlet">Devlet</option>
-    <option value="vakıf">Vakıf</option>
-  </select>
-  <select id="globalUniSort" style="padding:8px 12px; border-radius:6px; border:1px solid #475569; color:#000;">
-    <option value="default">Sıralama: Varsayılan</option>
-    <option value="az">İsim (A - Z)</option>
-    <option value="za">İsim (Z - A)</option>
-  </select>
-</div>
+
 <!-- Üst Menü -->
 <header class="navbar">
   <div class="logo-area">
@@ -2291,20 +2279,7 @@ async function loadRealYokAtlasData() {
 renderUniversities();
 initTurkeyMap();
 loadRealYokAtlasData();
-// Yeni Kullanıcı Etkileşimi: Tema Değiştirici (Dark/Light Mode)
-(function addThemeSwitcher() {
-  const btn = document.createElement("button");
-  btn.id = "themeToggleBtn";
-  btn.innerText = "🌙 Gece / ☀️ Gündüz Modu";
-  btn.style.cssText = "position:fixed; bottom:20px; right:20px; z-index:9999; padding:10px 16px; border-radius:25px; border:none; background:#2563eb; color:#fff; font-weight:bold; cursor:pointer; box-shadow:0 4px 12px rgba(0,0,0,0.3);";
-  let isLight = false;
-  btn.onclick = () => {
-    isLight = !isLight;
-    document.body.style.filter = isLight ? "invert(0.92) hue-rotate(180deg)" : "none";
-    btn.innerText = isLight ? "🌙 Gece Moduna Dön" : "☀️ Gündüz Moduna Geç";
-  };
-  document.body.appendChild(btn);
-})();
+
 </script>
 
 </body>
